@@ -373,5 +373,8 @@
   "sendWhatsAppMessage": "Envoyer un message WhatsApp",
   "editProspectStatus": "Modifier le statut de {name}",
   "prospectStatusSaveError": "Statut non enregistré. Ta saisie est conservée. Recharge la liste et vérifie tes droits avant de réessayer.",
-  "prospectUnavailable": "Ce prospect est introuvable ou inaccessible. Reviens à sa fiche avant de créer un élément associé."
+  "prospectUnavailable": "Ce prospect est introuvable ou inaccessible. Reviens à sa fiche avant de créer un élément associé.",
+  "addProspectInMonth": "Ajouter un contact en {month}",
+  "prospectReceptionDate": "Date de réception du contact",
+  "prospectReceptionDateHelp": "Le contact sera classé dans le mois de cette date. Ajustez le jour si nécessaire."
 }

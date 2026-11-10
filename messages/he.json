@@ -373,5 +373,8 @@
   "sendWhatsAppMessage": "שליחת הודעת WhatsApp",
   "editProspectStatus": "עריכת הסטטוס של {name}",
   "prospectStatusSaveError": "הסטטוס לא נשמר. הטיוטה נשמרה. יש לרענן את הרשימה ולבדוק הרשאות לפני ניסיון נוסף.",
-  "prospectUnavailable": "הליד לא נמצא או שאינו נגיש. יש לחזור לכרטיס הליד לפני יצירת פריט משויך."
+  "prospectUnavailable": "הליד לא נמצא או שאינו נגיש. יש לחזור לכרטיס הליד לפני יצירת פריט משויך.",
+  "addProspectInMonth": "הוספת איש קשר ב{month}",
+  "prospectReceptionDate": "תאריך קבלת איש הקשר",
+  "prospectReceptionDateHelp": "איש הקשר ישויך לחודש של תאריך זה. ניתן לשנות את היום לפי הצורך."
 }

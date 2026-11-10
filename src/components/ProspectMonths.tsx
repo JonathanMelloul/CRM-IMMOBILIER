@@ -1,6 +1,7 @@
 'use client';
 import {useLocale,useTranslations} from 'next-intl';
-import {monthLabel,prospectMonths} from '@/lib/prospect-months';
+import Link from 'next/link';
+import {monthLabel,prospectMonths,validProspectMonth} from '@/lib/prospect-months';
 import type {Row} from '@/lib/model';
 
 export default function ProspectMonths({rows,month,onChange}:{rows:Row[];month:string;onChange:(month:string)=>void}) {
@@ -12,5 +13,6 @@ export default function ProspectMonths({rows,month,onChange}:{rows:Row[];month:s
    {prospectMonths(rows).map(([key,count])=><button type="button" key={key} aria-pressed={month===key} onClick={()=>onChange(key)}>{key==='unknown'?t('unknownReceptionMonth'):monthLabel(key,locale)} <span>{count}</span></button>)}
   </div>
   <p className="muted" role="status">{month==='all'?t('allProspectMonths'):month==='unknown'?t('unknownReceptionMonth'):monthLabel(month,locale)}</p>
+  {validProspectMonth(month)&&<Link className="button" href={`/${locale}/prospects/new?month=${month}`}>+ {t('addProspectInMonth',{month:monthLabel(month,locale)})}</Link>}
  </div>;
 }
